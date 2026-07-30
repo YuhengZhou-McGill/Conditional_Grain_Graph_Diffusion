@@ -1,4 +1,4 @@
-# Conditional Grain-Graph Diffusion for Property-Guided Inverse Design of Polycrystalline Microstructures
+# Conditional Grain-Graph Diffusion
 
 Code and selected data accompanying the manuscript **“Conditional grain-graph diffusion for property-guided inverse design of polycrystalline microstructures”** (Zhou et al.).
 
